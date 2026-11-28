@@ -262,7 +262,7 @@ export default function App() {
         <Process />
         <Contact />
       </main>
-      <footer className="footer">
+      <footer className="footer" suppressHydrationWarning>
         © {new Date().getFullYear()} {person.name}. Built with React and Vite.
       </footer>
     </>
