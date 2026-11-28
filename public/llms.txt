@@ -1,0 +1,34 @@
+# Surya Karthik
+
+> Software and AI engineer in Bengaluru, India. B.E. Computer Science (Artificial Intelligence) at Dayananda Sagar Academy of Technology and Management (DSATM), graduating July 2027. Open to 2027 internships.
+
+I build full-stack web apps and applied machine-learning systems, from prototype to something people can use. Main tools: Python, TypeScript, React, PyTorch, FastAPI, Docker, PostgreSQL, MongoDB, Redis, Next.js.
+
+## Links
+
+- [Portfolio](https://surya-karthik.vercel.app/)
+- [GitHub](https://github.com/Suryakarthik-1)
+- [LinkedIn](https://www.linkedin.com/in/surya-karthik-/)
+- [Resume (PDF)](https://surya-karthik.vercel.app/resume.pdf)
+
+## Experience
+
+- Freelance Frontend Developer, CryptoDigvijay (2025): multi-page company website in React and Vite.
+- Full Stack Web Developer Intern, Fabits (Jan–May 2024): features across a React, Node.js and MongoDB app; cut API response latency by 30%.
+
+## Projects
+
+- [Boardflow](https://github.com/Suryakarthik-1/Boardflow): real-time collaborative AI whiteboard using Yjs CRDTs, offline editing and Redis pub/sub scaling.
+- [DocForensics](https://github.com/Suryakarthik-1/DocForensics): detects tampered and AI-generated documents with a two-stream U-Net plus seven classical forensic detectors; 0.94 validation AUC.
+- [InsuranceOrg](https://github.com/Suryakarthik-1/Insurence_tracker): policy manager for an insurance agent; Gemini extracts structured data from policy PDFs.
+- [Clipman](https://github.com/Suryakarthik-1/Clipboard-for-Fedora): clipboard history manager for Linux (X11 and Wayland) with secret detection.
+- [Grover's Search in Qiskit](https://github.com/Suryakarthik-1/Grover-s-Algorithm-implemented-in-Python-using-Qiskit): Grover's algorithm with an analysis of amplitude amplification.
+- [Urban Nexus](https://github.com/Suryakarthik-1/SmartCityIntegrated): smart city admin dashboard and citizen portal.
+- [TaskBoard](https://github.com/Suryakarthik-1/TaskBoard): Java web task manager with Servlets, JSP, Hibernate and Spring.
+- [Finance Tracker](https://github.com/Suryakarthik-1/Finance-Tracker): Java Swing income and expense tracker.
+- [CryptoDigvijay](https://github.com/Suryakarthik-1/CryptoDIgvijay): corporate website for a YouTube creator.
+
+## Achievements
+
+- Co-inventor on an Indian patent application (published Jan 2026): an adaptive therapeutic system for chronic venous insufficiency.
+- Harvard CS50x: Introduction to Computer Science.

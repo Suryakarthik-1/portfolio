@@ -55,7 +55,7 @@ function Hero() {
         </div>
       </div>
       <div className="hero-photo-wrap" aria-hidden="true">
-        <img className="hero-photo" src="/hero-cutout.png" alt="" width="765" height="1024" />
+        <img className="hero-photo" src="/hero-cutout.webp" alt="Surya Karthik" width="765" height="1024" />
       </div>
     </section>
   );

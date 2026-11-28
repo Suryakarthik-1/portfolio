@@ -54,7 +54,7 @@ Other files:
 - `src/App.jsx`: page layout and sections
 - `src/styles.css`: colours (CSS variables at the top), fonts and responsive rules
 - `src/ContactForm.jsx`: contact form (Formspree form ID is set here)
-- `public/hero-cutout.png`: hero photo (transparent background)
+- `public/hero-cutout.webp`: hero photo (transparent background)
 - `public/resume.pdf`: the file the Download Resume button serves
 
 ## Contact form
